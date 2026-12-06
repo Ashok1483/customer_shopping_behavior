@@ -96,7 +96,7 @@ Interactive Filters:
 Customer-Shopping-Behavior-Analysis/
 │
 ├── Python/
-│   └── customer_shopping_cleaning.ipynb
+│   └── [customer_shopping_cleaning.ipynb](https://github.com/Ashok1483/customer_shopping_behavior/blob/main/customer%20shoping%20dataset-checkpoint.ipynb)
 │
 ├── SQL/
 │   └── customer_shopping_analysis.sql
